@@ -1,0 +1,117 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.hero-section{
+    
+    display: flex;
+    justify-content: space-between;
+    align-self: center;
+    min-height: 85vh;
+    height: auto;
+    width: 100vw;
+    background:#f8fafc;
+}
+/*-----------------------------HERO CONTENT-------------------------*/
+.hero-content{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 32px;
+}
+.hero-content h1{
+    color: #334155;
+    font-size: 32px;
+    font-weight: 600;
+    margin: 20px;
+}
+.hero-content p{
+     margin: 20px;
+    color: #64748b;
+    line-height: 1.7;
+    font-size: 1rem;
+}
+ 
+.hero-content button{
+     width:50%;
+    padding: 12px;
+
+    border:none;
+    border-radius:12px;
+
+    background:linear-gradient( 135deg, #4f46e5, #2563eb );
+    color:white;
+   font-size:16px;
+    font-weight:600;
+   cursor:pointer;
+ transition:.3s ease
+}
+
+.hero-content button:hover{
+ background-color: #2563eb;
+    transform:translateY(-2px);
+      box-shadow: 0 10px 20px rgba(37,99,235,0.25);
+
+}
+
+/*-----------------------------HERO IMAGE-------------------------------*/
+.hero-img{
+   flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.hero-img img{
+    width: 80%;
+    height: auto;
+    box-shadow: 3px 5px 15px rgba(37,99,235,0.25);
+    border-radius: 16px;
+}
+
+
+@media(max-width: 992px){
+    .hero-section{
+    margin: auto;
+   flex-direction: column;
+}
+/*-----------------------------HERO CONTENT-------------------------*/
+.hero-content{
+   width: 100%;
+    padding: 20px;
+}
+.hero-content h1{
+    color: #334155;
+    font-size: 30px;
+    font-weight: 500;
+    margin: 20px;
+}
+.hero-content p{
+     margin: 20px;
+    color: #64748b;
+    line-height: 1.4;
+    font-size: 1rem;
+}
+ 
+.hero-content button{
+     width:50%;
+   font-size:20px;
+    font-weight:500;
+   
+}
+
+/*-----------------------------HERO IMAGE-------------------------------*/
+.hero-img{
+   flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.hero-img img{
+    width: 70%;
+    height: auto;
+}
+
+}

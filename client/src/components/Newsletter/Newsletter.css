@@ -1,0 +1,148 @@
+.newsletter{
+    background: #f8f9fa;
+    padding: 60px 0px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    border-radius: 12px;
+     box-shadow: 2px 15px 15px rgba(0,0,0,0.05);
+     width: 100%;
+}
+.newsletter-content{
+    width: 50%;
+     display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+}
+.newsletter-content h2{
+           font-size: 24px;
+           font-weight: 500;
+           color: #4f46e5;
+}
+.newsletter-content p{
+    color: #334155;
+    padding: 12px;
+}
+.newsletter form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 50%;
+}
+
+.newsletter form input{
+
+    width:60%;
+    height:50px;
+    margin-bottom:20px;
+
+    border:1px solid #cbd5e1;
+    border-radius:12px;
+
+    padding:8px;
+    font-size:15px;
+
+    outline:none;
+    transition:.3s;
+}
+
+.newsletter form input::placeholder{
+    color: #334155;
+}
+.newsletter form input:focus{
+
+    border-color:#6366f1;
+
+    box-shadow:0 0 0 4px rgba(99,102,241,0.15);
+
+}
+
+/* Button */
+
+ .newsletter form button{
+      background:linear-gradient( 135deg, #4f46e5, #2563eb );
+    width:30%;
+    
+    border:none;
+    border-radius:12px;
+    padding: 12px;
+    color:white;
+   font-size:16px;
+    font-weight:600;
+   cursor:pointer;
+ transition:.3s ease
+}
+
+
+ .newsletter form button:hover{
+ background-color: #2563eb;
+    transform:translateY(-2px);
+      box-shadow: 0 10px 20px rgba(37,99,235,0.25);
+
+}
+
+/*----------------------------------------
+    
+                              TABLET RESPONSIVE
+
+                              -------------------------------------------------*/
+
+@media(max-width : 992px){
+    .newsletter{
+   
+    padding: 24px 0px;
+    flex-wrap: wrap;
+}
+.newsletter-content{
+   flex-wrap: wrap;
+}
+
+
+.newsletter form{
+   flex-wrap: wrap;
+}
+
+.newsletter form input{
+      width:80%;
+    margin-bottom:20px;
+padding:8px;
+    font-size:15px;
+}
+
+}
+
+/*----------------------------------------
+    
+                              MOBILE RESPONSIVE
+
+                              -------------------------------------------------*/
+@media(max-width : 668px){
+    .newsletter{
+    flex-direction: column;
+    padding: 4px 8px;
+    
+}
+.newsletter-content{
+   flex-wrap: wrap;
+   width: 100%;
+}
+
+
+.newsletter form{
+   flex-wrap: wrap;
+}
+
+.newsletter form input{
+      width:100%;
+    margin-bottom:20px;
+padding:8px;
+    font-size:15px;
+}
+.newsletter form button{
+    width: 100%;
+}
+
+}

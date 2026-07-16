@@ -1,0 +1,177 @@
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+
+
+.container{
+    min-height:100vh;
+    width:100%;
+    display:flex;
+    background:#f8fafc;
+}
+
+
+/* LEFT FORM SECTION */
+
+.form{
+    width:45%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:white;
+}
+
+
+.form form{
+    width:100%;
+    max-width:420px;
+}
+
+
+.form h1{
+    font-size:40px;
+    margin-bottom:30px;
+    color: #6366f1;
+    text-align:center;
+    font-weight: bold;
+}
+
+
+/* Labels */
+
+.form label{
+    display:block;
+    margin-bottom:8px;
+    color: #334155;
+    font-weight:500;
+    font-size: 20px;
+}
+
+
+/* Inputs */
+
+.form input{
+
+    width:100%;
+    height:50px;
+    margin-bottom:20px;
+
+    border:1px solid #cbd5e1;
+    border-radius:12px;
+
+    padding:0 15px;
+    font-size:15px;
+
+    outline:none;
+    transition:.3s;
+}
+
+.form input::placeholder{
+    color: #334155;
+}
+.form input:focus{
+
+    border-color:#6366f1;
+
+    box-shadow:0 0 0 4px rgba(99,102,241,0.15);
+
+}
+
+/* Button */
+
+.form button{
+
+    width:100%;
+    height:52px;
+
+    border:none;
+    border-radius:12px;
+
+    background:linear-gradient( 135deg, #4f46e5, #2563eb );
+    color:white;
+   font-size:16px;
+    font-weight:600;
+   cursor:pointer;
+ transition:.3s ease
+}
+
+
+.form button:hover{
+ background-color: #2563eb;
+    transform:translateY(-2px);
+      box-shadow: 0 10px 20px rgba(37,99,235,0.25);
+
+}
+.form form p{
+    margin-top: 20px;
+    color: #64748b;
+}
+.form a{
+    color: #2563eb;
+    font-weight: 600;
+}
+.form a:hover{
+    text-decoration: underline;
+}
+
+/* -----------------------------RIGHT IMAGE SECTION-------------------- */
+
+.image{
+
+    width:55%;
+   display:flex;
+    justify-content:center;
+    align-items:center;
+   background:linear-gradient( 135deg, #2563eb, #7c3aed);
+  overflow:hidden;
+}
+
+.image img{
+width:80%;
+max-width:600px;
+animation:float 3s ease-in-out infinite;
+
+}
+
+
+
+@keyframes float{
+
+    0%{
+        transform:translateY(0px);
+    }
+
+    50%{
+        transform:translateY(-15px);
+    }
+
+    100%{
+        transform:translateY(0px);
+    }
+
+}
+
+
+
+/* Responsive */
+
+@media(max-width:900px){
+
+    .container{
+        flex-direction:column;
+    }
+
+
+    .form,
+    .image{
+        width:100%;
+   }
+
+   .image{
+       height:350px;
+}
+
+}

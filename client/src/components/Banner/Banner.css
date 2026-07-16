@@ -1,0 +1,41 @@
+.banner{
+    background-image: url("../../imgs/hero-section\ img.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 60px;
+}
+.banner h1{
+    font-size: 32px;
+    font-weight: 500;
+    color: white;
+     color: #4f46e5;
+     padding: 12px;
+}
+.banner p{
+   color: #334155;
+ 
+   font-weight: 400;
+   font-size: 16px;
+}
+.banner button{
+
+ background:linear-gradient( 135deg, #4f46e5, #2563eb );
+    width:15%;
+    margin: 24px;
+    border:none;
+    border-radius:12px;
+    padding: 8px;
+    color:white;
+   font-size:16px;
+    font-weight:600;
+   cursor:pointer;
+ transition:.3s ease
+}
+
+
+.banner button:hover{
+ background-color: #2563eb;
+    transform:translateY(-2px);
+      box-shadow: 0 10px 20px rgba(37,99,235,0.25);
+
+}
