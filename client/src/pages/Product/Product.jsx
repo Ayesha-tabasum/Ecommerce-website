@@ -24,8 +24,15 @@ const Product = () => {
   const fetchProduct = async (signal) => {
   try {
     setLoading(true);
-    let data = await getAllProducts(filters, signal);
-    setProduct(data.data);
+    const products = Array.isArray(data)
+  ? data
+  : Array.isArray(data?.data)
+  ? data.data
+  : Array.isArray(data?.products)
+  ? data.products
+  : [];
+
+setProduct(products);
   } catch (error) {
     if (error.name !== "CanceledError") console.log(error);
   } finally {
