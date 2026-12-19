@@ -19,19 +19,29 @@ const Categories = () => {
   const [editingId,setEditingId]=useState(null)
     const token=localStorage.getItem("token")
   //get category
-  
-       const fetchCategory=async () => {
-        try {
-           let res=await getCategory();
-           console.log(res);
-        setCategory(res.data)
-        } catch (error) {
-          console.log(error)
-        }
-       }
-       useEffect(()=>{
-           fetchCategory();
-       },[])
+  const fetchCategory = async () => {
+  try {
+    const res = await getCategory();
+
+    console.log("Category API Response:", res);
+
+    const categories = Array.isArray(res)
+      ? res
+      : Array.isArray(res?.data)
+      ? res.data
+      : Array.isArray(res?.categories)
+      ? res.categories
+      : Array.isArray(res?.data?.categories)
+      ? res.data.categories
+      : [];
+
+    setCategory(categories);
+
+  } catch (error) {
+    console.log("Category Fetch Error:", error);
+    setCategory([]);
+  }
+};
 
   //------------------------handle change------------------//
   const handleChange=(e)=>{
