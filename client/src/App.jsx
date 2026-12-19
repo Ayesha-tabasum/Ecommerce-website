@@ -1,5 +1,5 @@
 import { AuthProvider } from "./context/AuthContext"
-import AppRoutes from "./routes/appRoutes"
+import AppRoutes from "./routes/AppRoutes.jsx"
 import { ToastContainer } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
 
